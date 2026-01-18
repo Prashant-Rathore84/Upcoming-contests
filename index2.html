@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platforms</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="work.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        .platform-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        .platform-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .platform-logo {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-5" href="index.html">Upcoming Coding Contest</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Platforms</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="text-center my-5">
+        <h1 class="fw-bold">Popular Coding Platforms</h1>
+        <p class="text-muted">Click on any platform to visit its official website</p>
+    </header>
+
+    <!-- Platform Cards -->
+    <div class="container">
+        <div class="row g-4 justify-content-center">
+
+            <!-- Card Template -->
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <a href="https://www.codeforces.com/" target="_blank" class="text-decoration-none">
+                    <div class="card platform-card h-100 text-center p-4 shadow-sm">
+                        <img src="https://static.codeforces.com/s/100x100/images/codeforces-logo.png"
+                            alt="Codeforces Logo" class="mb-3 platform-logo">
+                        <h5 class="fw-bold text-dark">Codeforces</h5>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <a href="https://www.codechef.com/" target="_blank" class="text-decoration-none">
+                    <div class="card platform-card h-100 text-center p-4 shadow-sm">
+                        <img src="https://s3.amazonaws.com/codechef_shared/sites/all/themes/abessive/images/codechef_logo.svg"
+                            alt="CodeChef Logo" class="mb-3 platform-logo">
+                        <h5 class="fw-bold text-dark">CodeChef</h5>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <a href="https://leetcode.com/" target="_blank" class="text-decoration-none">
+                    <div class="card platform-card h-100 text-center p-4 shadow-sm">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png"
+                            alt="LeetCode Logo" class="mb-3 platform-logo">
+                        <h5 class="fw-bold text-dark">LeetCode</h5>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <a href="https://atcoder.jp/" target="_blank" class="text-decoration-none">
+                    <div class="card platform-card h-100 text-center p-4 shadow-sm">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/AtCoder_logo.svg"
+                            alt="AtCoder Logo" class="mb-3 platform-logo">
+                        <h5 class="fw-bold text-dark">AtCoder</h5>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Add more platforms as needed -->
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <a href="https://www.hackerrank.com/" target="_blank" class="text-decoration-none">
+                    <div class="card platform-card h-100 text-center p-4 shadow-sm">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/HackerRank_logo.png"
+                            alt="HackerRank Logo" class="mb-3 platform-logo">
+                        <h5 class="fw-bold text-dark">HackerRank</h5>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <a href="https://www.hackerearth.com/" target="_blank" class="text-decoration-none">
+                    <div class="card platform-card h-100 text-center p-4 shadow-sm">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/f/f2/HackerEarth_Logo.png"
+                            alt="HackerEarth Logo" class="mb-3 platform-logo">
+                        <h5 class="fw-bold text-dark">HackerEarth</h5>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </div>
+   
+</body>
+
+</html>

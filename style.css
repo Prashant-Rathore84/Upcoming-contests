@@ -1,0 +1,124 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Optional: Smoke white navbar */
+.bg-smoke {
+  background-color: #f9fafb;
+}
+
+.navele{
+  margin-right: 40%;
+}
+
+.navele a {
+  color: rgb(67, 67, 67);
+  font-weight: lighter;
+  position: relative; 
+  text-decoration: none; 
+  transition: color 0.3s ease; 
+}
+
+/* Bottom border using ::after */
+.navele a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;          
+  height: 2px;       
+  background-color: green; 
+  transition: width 0.3s ease;
+}
+
+/* Hover effect */
+.navele a:hover::after {
+  width: 100%; 
+}
+
+.navele a:hover {
+  color: blue;
+}
+
+.platform-filters .btn {
+  margin-right: 0.5rem;           /* gap between buttons */
+  background-color: transparent;  /* no fill */
+  border: 1px solid black;        /* black border */
+  color: black;                   /* black text */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.platform-filters .btn:hover {
+  background-color: rgba(173, 216, 230, 0.2); /* light grey-blue mix with low opacity */
+  transform: scale(1.03);                     /* slight zoom on hover */
+}
+
+.para{
+  color: rgb(119, 120, 119);
+}
+
+.heading{
+  color: black;
+ 
+  font-size: larger;
+  font-weight: 900;
+}
+
+.container.mt-4 {
+  margin-top: 50px !important;
+}
+
+
+.heading h1 {
+  font-weight: 700;            
+  letter-spacing: -0.5px;        
+}
+
+
+.para p {
+  color: #555;                   
+  font-size: 0.95rem;           
+            
+}
+
+
+/* ===== Filter buttons minimal look ===== */
+.platform-filters .btn {
+  margin: 0 6px;
+  border-color: #000;
+  color: #000;
+  background-color: transparent;
+  opacity: 0.7;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect (light grey + blue mix) */
+.platform-filters .btn:hover {
+  background-color: rgba(0, 123, 255, 0.08);
+  opacity: 1;
+}
+
+.card {
+  border-radius: 16px;
+  border: 1px solid #eee;
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.bg-orange {
+  background-color: #00ddff !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+footer {
+  background-color: #fff;
+  font-size: 0.9rem;
+}
+
